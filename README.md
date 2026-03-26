@@ -40,6 +40,7 @@
 1.  **`LLM_server`**: (LLM 기반 카카오톡 챗봇 API)
 2.  **`Capstone-Python_server`**: (실내 위치 측위 및 재난 대피 경로 API)
 3.  **`MES Project`**:(AI 모델을 사용한 MES 시스템)
+4.  **'KY_TASK'**:(KY의 판매물품 컴프레셔의 전력 사용량 감소를 위한 서비스)
 
 <br>
 
